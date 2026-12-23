@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esquí 29 de diciembre: estaciones</title><style>:root{color-scheme:light dark;--color-fg:light-dark(#16202b,#e9eef3);--color-fg-muted:light-dark(#566474,#a3b0bd);--color-bg:light-dark(#fff,#10161d);--color-border-line:light-dark(#dbe2e9,#2b3642);
+--font-anthropic-serif:Georgia,"Times New Roman",serif;--cds-font-size-heading:22px;--cds-font-size-caption:13px;--cds-font-weight-medium:600;--cds-text-secondary:var(--color-fg-muted);--cds-chart-grid:var(--color-border-line);--cds-chart-reference:light-dark(#7c8a99,#8593a1);--cds-surface-popover:light-dark(#fff,#1b2530);--cds-shadow-popover:0 2px 10px #0004;--c0:light-dark(#0b63b5,#6db3f5);--c1:light-dark(#c8501e,#f29a6b)}
+*{box-sizing:border-box}body{margin:0;padding:32px 20px 56px;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 system-ui,sans-serif}
+footer{max-width:1120px;margin:40px auto 0;color:var(--color-fg-muted);font-size:14px}a{color:var(--c0)}
+.sk{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;max-width:1120px;margin:0 auto;color:var(--color-fg)}
+.sk h1{font:400 38px/1.1 var(--font-anthropic-serif);margin:0 0 10px}
+.sk h2{font-size:var(--cds-font-size-heading);margin:0 0 6px}
+.sk p{margin:0 0 10px;max-width:70ch;line-height:1.5}
+.sk .mut{color:var(--color-fg-muted)}
+.sk .wrap{overflow-x:auto}
+.sk table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.sk th,.sk td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.sk th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.sk .com{min-width:220px}
+.sk .ch{min-height:300px;position:relative}
+.sk .ch text{fill:var(--cds-text-secondary);font-size:13px}
+.sk li{margin-bottom:7px;max-width:70ch;line-height:1.5}
+</style></head><body>
+<div class="sk">
+<header>
+<h1>¿Dónde esquiamos el 29 de diciembre?</h1>
+<p>Va en cabeza <b data-draw="lider" data-source="ultimo" data-field="estacion" data-row="0">—</b>. Parte del <span data-draw="fecha">—</span>; la clasificación es provisional y se revisa cada día.</p>
+</header>
+<section id="clasificacion" data-embeddable>
+<h2>Clasificación de las 8 estaciones</h2>
+<p class="mut">El índice (de 0 a 100) suma conservación de la nieve según orientación y altitud (40), terreno abierto (30), espesor (20) y viaje (10). Con menos de 5 puntos de diferencia, considéralas empatadas. El coche incluye un margen por tráfico navideño y carretera de invierno. La hora de salida suma una parada corta, aparcar y ponerse las botas, para estar en pista a las 9:00.</p>
+<div class="wrap"><table data-source="ultimo" data-row-key="estacion">
+<thead><tr><th data-field="puesto">N.º</th><th data-field="estacion">Estación</th><th data-field="indice">Índice</th><th data-field="nieve_alta">Nieve arriba (cm)</th><th data-field="cambio">Cambio (cm)</th><th data-field="abierto">Abierto</th><th data-field="viaje">Coche</th><th data-field="salida">Salir a las</th><th data-field="comentario">Por qué</th></tr></thead>
+<tbody data-draw="tabla"></tbody></table></div>
+</section>
+<section id="orientacion">
+<h2>Orientación: dónde se conservará mejor la nieve</h2>
+<p class="mut">De más a menos umbría. Terreno frío es el que recibe muy poco sol directo a finales de diciembre, contando la sombra de las montañas. Son todas las pistas del mapa, no solo las abiertas.</p>
+<div class="wrap"><table data-source="orientacion" data-row-key="estacion">
+<thead><tr><th data-field="estacion">Estación</th><th data-field="norte">Norte (%)</th><th data-field="este">Este (%)</th><th data-field="sur">Sur (%)</th><th data-field="oeste">Oeste (%)</th><th data-field="frio_pista">Pistas frías (%)</th><th data-field="frio_fuera">Fuera de pista frío (%)</th><th data-field="sol_fuera">Fuera de pista muy soleado (%)</th><th data-field="alt_media">Altitud media (m)</th></tr></thead>
+<tbody data-draw="tori"></tbody></table></div>
+<p>Las umbrías guardan mejor la nieve, pero también las capas débiles. Que la nieve esté fría no significa que la ladera sea segura.</p>
+</section>
+<section id="temperatura" data-embeddable>
+<h2>Temperatura máxima de día a 2.000 m</h2>
+<p class="mut">Media de las 8 estaciones según dos modelos, en °C. Por encima de 0 la nieve se humedece al sol y luego se hiela.</p>
+<div class="ch" data-draw="grafico" data-source="dias"></div>
+</section>
+<section id="dias">
+<h2>Qué tiempo hará hasta el 29</h2>
+<p class="mut">Mínimo y máximo entre las 8 estaciones, a 2.000 m. Las rachas en las crestas pueden ser mayores.</p>
+<div class="wrap"><table data-source="dias" data-row-key="dia">
+<thead><tr><th data-field="dia">Día</th><th data-field="nieve">Nieve nueva (cm)</th><th data-field="temp">Máx. (°C)</th><th data-field="racha">Racha máx. (km/h)</th><th data-field="humedad">Humedad (%)</th><th data-field="iso">Isoterma 0 °C (m)</th></tr></thead>
+<tbody data-draw="tdias"></tbody></table></div>
+</section>
+<section id="dia29">
+<h2>El 29, estación por estación</h2>
+<p class="mut">De 9 a 17 h a 2.000 m. Cada intervalo va de un modelo al otro.</p>
+<div class="wrap"><table data-source="d29" data-row-key="estacion">
+<thead><tr><th data-field="estacion">Estación</th><th data-field="temp">Mín. y máx. (°C)</th><th data-field="racha">Racha (km/h)</th><th data-field="humedad">Humedad (%)</th><th data-field="nubes">Nubes (%)</th></tr></thead>
+<tbody data-draw="t29"></tbody></table></div>
+</section>
+<section id="vigilar">
+<h2>Qué puede cambiar la decisión</h2>
+<ul>
+<li>Cuánto terreno abre cada estación desde el 23, sobre todo Grand Tourmalet y Astún.</li>
+<li>Cuánta nieve deja el frente del 27. Con pocos centímetros habrá nieve nueva fina sobre una capa dura.</li>
+<li>Si el calor del 24 al 26 se confirma, la mejor nieve quedará en laderas norte y cotas altas.</li>
+<li>El riesgo de aludes. Fuera de pista, mira el boletín del mismo día y lleva ARVA, pala y sonda.</li>
+</ul>
+</section>
+</div>
+<footer>Datos: partes de las estaciones, Infonieve, Pyreneige, N'PY y Skiinfo. Previsión: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Pistas: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, vía Overture Maps. Clasificación orientativa: consulta siempre el parte oficial y el boletín de aludes.</footer>
+<script src="d3.min.js"></script><script>(async()=>{
+const R={},C={},D={},st={};
+const dash={colors:['var(--c0)','var(--c1)'],
+ calc:(id,o)=>{C[id]=o;},draw:(n,f)=>{D[n]=f;},
+ data:(id)=>{if(C[id]){const i=C[id].inputs;if(i.some(k=>!R[k]))return{status:'error',data:[]};return st[id]??={status:'ok',data:C[id].fn(...i.map(k=>R[k]))};}return R[id]?{status:'ok',data:R[id]}:{status:'error',data:[]};}};
+await Promise.all(['partes','prevision','orientacion'].map(async k=>{try{const r=await fetch('datos/'+k+'.json',{cache:'no-cache'});if(r.ok)R[k]=(await r.json()).rows;}catch(e){console.error(k,e);}}));
+
+dash.calc('ultimo',{inputs:['partes'],title:'Último parte por estación',description:'Parte más reciente y cambio de nieve respecto al parte anterior',fn:(partes)=>{
+ const fs=[...new Set(partes.map(r=>r.fecha))].sort(),u=fs.at(-1),p=fs.at(-2);
+ return partes.filter(r=>r.fecha===u).sort((a,b)=>a.puesto-b.puesto).map(r=>{const q=partes.find(x=>x.fecha===p&&x.estacion===r.estacion);const c=q&&q.nieve_alta!=null&&r.nieve_alta!=null?r.nieve_alta-q.nieve_alta:null;return {...r,cambio:c==null?'–':(c>0?'+':'')+c};});
+}});
+dash.calc('dias',{inputs:['prevision'],title:'Previsión por día',description:'Intervalo entre estaciones y modelos; nieve e isoterma solo de GFS',fn:(prevision)=>{
+ const rg=(v)=>{v=v.filter(x=>x!=null).map(Math.round);if(!v.length)return '–';const a=Math.min(...v),b=Math.max(...v);return a===b?String(a):a+' a '+b;};
+ const av=(v)=>v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length*10)/10:null;
+ return [...new Set(prevision.map(r=>r.dia))].sort().map(d=>{const r=prevision.filter(x=>x.dia===d),g=r.filter(x=>x.modelo==='GFS'),e=r.filter(x=>x.modelo==='ECMWF');
+ return {dia:d.slice(8)+' dic',nieve:rg(g.map(x=>x.nieve_cm)),temp:rg(r.map(x=>x.t_max_dia)),racha:rg(r.map(x=>x.racha_max)),humedad:rg(r.map(x=>x.humedad)),iso:rg(g.map(x=>x.isoterma0==null?null:Math.round(x.isoterma0/50)*50)),gfs:av(g.map(x=>x.t_max_dia)),ecmwf:av(e.map(x=>x.t_max_dia))};});
+}});
+dash.calc('d29',{inputs:['prevision'],title:'Previsión del 29 por estación',description:'Intervalo entre GFS y ECMWF el 29 de diciembre',fn:(prevision)=>{
+ const rg=(v)=>{v=v.filter(x=>x!=null).map(Math.round);if(!v.length)return '–';const a=Math.min(...v),b=Math.max(...v);return a===b?String(a):a+' a '+b;};
+ const r=prevision.filter(x=>x.dia==='2026-12-29');
+ return [...new Set(r.map(x=>x.estacion))].map(s=>{const q=r.filter(x=>x.estacion===s);return {estacion:s,temp:rg(q.flatMap(x=>[x.t_min_dia,x.t_max_dia])),racha:rg(q.map(x=>x.racha_max)),humedad:rg(q.map(x=>x.humedad)),nubes:rg(q.map(x=>x.nubes))};});
+}});
+const fill=(name,id,cols)=>dash.draw(name,(el)=>{
+ const g=dash.data(id);
+ el.replaceChildren(...(g.status==='ok'?g.data:[]).map(r=>{const tr=document.createElement('tr');cols.forEach(c=>{const td=document.createElement('td');td.textContent=r[c]??'–';if(c==='comentario')td.className='com';if(c==='viaje')td.style.whiteSpace='nowrap';tr.append(td);});return tr;}));
+ if(g.status==='error'){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols.length;td.textContent='No se han podido cargar los datos.';tr.append(td);el.append(tr);}
+});
+fill('tabla','ultimo',['puesto','estacion','indice','nieve_alta','cambio','abierto','viaje','salida','comentario']);
+fill('tori','orientacion',['estacion','norte','este','sur','oeste','frio_pista','frio_fuera','sol_fuera','alt_media']);
+fill('tdias','dias',['dia','nieve','temp','racha','humedad','iso']);
+fill('t29','d29',['estacion','temp','racha','humedad','nubes']);
+dash.draw('lider',(el)=>{const g=dash.data('ultimo');el.textContent=g.status==='ok'&&g.data.length?g.data[0].estacion:'—';});
+dash.draw('fecha',(el)=>{const g=dash.data('ultimo');el.textContent=g.status==='ok'&&g.data.length?Number(g.data[0].fecha.slice(8))+' de diciembre':'—';});
+dash.draw('grafico',(el)=>{
+ const g=dash.data('dias');el.replaceChildren();
+ if(g.status!=='ok'){el.textContent=g.status==='error'?'No se han podido cargar los datos.':'—';return;}
+ const W=el.clientWidth||600,H=300,m={t:16,r:70,b:28,l:36},R=g.data,S=[['gfs','GFS'],['ecmwf','ECMWF']];
+ const x=d3.scalePoint(R.map(r=>r.dia),[m.l,W-m.r]).padding(.2),vals=R.flatMap(r=>[r.gfs,r.ecmwf]).filter(v=>v!=null);
+ const y=d3.scaleLinear([Math.min(0,...vals)-1,Math.max(0,...vals)+1],[H-m.b,m.t]);
+ const s=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Temperatura máxima diaria a 2.000 m según GFS y ECMWF');
+ y.ticks(5).forEach(t=>{s.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(t)).attr('y2',y(t)).style('stroke',t===0?'var(--cds-chart-reference)':'var(--cds-chart-grid)');s.append('text').attr('x',m.l-8).attr('y',y(t)+4).attr('text-anchor','end').text(t+'°');});
+ R.forEach((r,i)=>{if(W>520||i%2===1)s.append('text').attr('x',x(r.dia)).attr('y',H-6).attr('text-anchor','middle').text(W>520?r.dia:r.dia.slice(0,2));});
+ const ends=[];
+ S.forEach(([k,n],i)=>{const q=R.filter(r=>r[k]!=null);if(!q.length)return;const c=dash.colors[i];
+  s.append('path').attr('d',d3.line(r=>x(r.dia),r=>y(r[k]))(q)).style('fill','none').style('stroke',c).style('stroke-width',2.5);
+  q.forEach(r=>s.append('circle').attr('cx',x(r.dia)).attr('cy',y(r[k])).attr('r',4).style('fill',c));
+  ends.push({n,y:y(q.at(-1)[k]),x:x(q.at(-1).dia)});});
+ ends.sort((a,b)=>a.y-b.y);if(ends.length>1&&ends[1].y-ends[0].y<16)ends[1].y=ends[0].y+16;
+ ends.forEach(e=>s.append('text').attr('x',e.x+9).attr('y',e.y+4).text(e.n));
+ const tip=d3.select(el).append('div').style('position','absolute').style('display','none').style('pointer-events','none').style('background','var(--cds-surface-popover)').style('box-shadow','var(--cds-shadow-popover)').style('padding','6px 10px').style('border-radius','6px').style('font-size','13px');
+ s.on('pointermove',ev=>{const px=d3.pointer(ev,el)[0],r=d3.least(R,d=>Math.abs(x(d.dia)-px));tip.style('display','block').style('top','8px').style('left',Math.max(0,Math.min(x(r.dia)+8,W-190))+'px').text(r.dia+': GFS '+(r.gfs??'–')+'°, ECMWF '+(r.ecmwf??'–')+'°');}).on('pointerleave',()=>tip.style('display','none'));
+});
+
+const all=()=>document.querySelectorAll('[data-draw]').forEach(el=>D[el.dataset.draw]?.(el));
+all();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;all();}});
+})();</script></body></html>
